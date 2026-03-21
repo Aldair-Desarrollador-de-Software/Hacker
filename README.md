@@ -6,5 +6,6 @@ Para correr el proyecto deben ejecutar este comando
 npm install -g live-server
 o si te da error ejecutar este 
 sudo npm install -g live-server
-<img width="1262" height="563" alt="image" src="https://github.com/user-attachments/assets/7091cf1b-28bb-4a78-abbe-76df70eaa26c" />
+<img width="1264" height="523" alt="image" src="https://github.com/user-attachments/assets/69f263d9-39cb-4f05-b464-a3c9f2423177" />
+
 
