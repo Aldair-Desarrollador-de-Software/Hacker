@@ -19,7 +19,7 @@ Ambas muestran el mismo contenido (inicio, servicios, precios, sobre mí y conta
   <img src="https://github.com/user-attachments/assets/69f263d9-39cb-4f05-b464-a3c9f2423177" width="850" alt="Landing page Hacker Ético con tema cyberpunk">
 </p>
 
-🎬 Además, el repositorio enlaza un [video corto de demostración](https://www.youtube.com/shorts/fqxZapQb6yo).
+🎬 Además, el repositorio enlaza un [video corto de demostración](https://www.youtube.com/watch?v=eZtTSiA5OuY&t=9s).
 
 ---
 
